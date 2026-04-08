@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Clone</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        /* Navigasi Atas */
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            padding: 15px 20px;
+            gap: 15px;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgba(0,0,0,0.87);
+            font-size: 13px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .btn-signin {
+            background-color: #1a73e8;
+            color: white;
+            padding: 9px 23px;
+            border-radius: 4px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* Area Utama */
+        main {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: -50px; /* Sedikit naik ke atas agar presisi */
+        }
+
+        .logo {
+            font-size: 80px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        /* Warna Logo Google */
+        .g-blue { color: #4285F4; }
+        .g-red { color: #EA4335; }
+        .g-yellow { color: #FBBC05; }
+        .g-green { color: #34A853; }
+
+        /* Kotak Pencarian */
+        .search-container {
+            width: 100%;
+            max-width: 584px;
+            position: relative;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 12px 20px;
+            border: 1px solid #dfe1e5;
+            border-radius: 24px;
+            font-size: 16px;
+            outline: none;
+            box-sizing: border-box;
+        }
+
+        .search-box:hover, .search-box:focus {
+            box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+            border-color: rgba(223,225,229,0);
+        }
+
+        /* Tombol di bawah pencarian */
+        .button-group {
+            margin-top: 30px;
+            display: flex;
+            gap: 12px;
+        }
+
+        .btn-search {
+            background-color: #f8f9fa;
+            border: 1px solid #f8f9fa;
+            border-radius: 4px;
+            color: #3c4043;
+            font-size: 14px;
+            padding: 10px 16px;
+            cursor: pointer;
+        }
+
+        .btn-search:hover {
+            border: 1px solid #dadce0;
+            box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #f2f2f2;
+            color: #70757a;
+            font-size: 14px;
+        }
+
+        .footer-top {
+            padding: 15px 30px;
+            border-bottom: 1px solid #dadce0;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 30px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#">Gmail</a>
+        <a href="#">Gambar</a>
+        <a href="#" style="font-size: 20px;">⋮⋮⋮</a>
+        <a href="#" class="btn-signin">Login</a>
+    </nav>
+
+    <main>
+        <div class="logo">
+            <span class="g-blue">G</span>
+            <span class="g-red">o</span>
+            <span class="g-yellow">o</span>
+            <span class="g-blue">g</span>
+            <span class="g-green">l</span>
+            <span class="g-red">e</span>
+        </div>
+
+        <div class="search-container">
+            <input type="text" class="search-box" title="Cari">
+        </div>
+
+        <div class="button-group">
+            <button class="btn-search">Penelusuran Google</button>
+            <button class="btn-search">Saya Sedang Beruntung</button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-top">Indonesia</div>
+        <div class="footer-bottom">
+            <div class="footer-links">
+                <span>Tentang</span>
+                <span>Periklanan</span>
+                <span>Bisnis</span>
+                <span>Cara kerja Penelusuran</span>
+            </div>
+            <div class="footer-links">
+                <span>Privasi</span>
+                <span>Persyaratan</span>
+                <span>Setelan</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
